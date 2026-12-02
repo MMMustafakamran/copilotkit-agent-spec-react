@@ -1,0 +1,315 @@
+{
+ "root": "agent-spec",
+ "savedAt": "2026-12-02",
+ "pages": {
+  "/agent-spec/webmcp": [
+   "/agent-spec/frontend-tools"
+  ],
+  "/agent-spec/frontend-tools": [
+   "/agent-spec/generative-ui",
+   "/agent-spec/human-in-the-loop",
+   "/agent-spec/inspector"
+  ],
+  "/agent-spec/multi-agent/subagents": [
+   "/agent-spec/shared-state",
+   "/agent-spec/shared-state/streaming"
+  ],
+  "/agent-spec/telemetry": [],
+  "/agent-spec/build-with-agents": [],
+  "/agent-spec/quickstart": [
+   "/agent-spec/inspector",
+   "/agent-spec/intelligence/quickstart",
+   "/agent-spec/langgraph",
+   "/agent-spec/react-spa",
+   "/agent-spec/wayflow"
+  ],
+  "/agent-spec/community-frameworks": [],
+  "/agent-spec/prebuilt-components/popup": [
+   "/agent-spec/custom-look-and-feel/slots",
+   "/agent-spec/migrate/v2",
+   "/agent-spec/prebuilt-components/chat",
+   "/agent-spec/prebuilt-components/chat-controls",
+   "/agent-spec/prebuilt-components/sidebar"
+  ],
+  "/agent-spec/prebuilt-components/sidebar": [
+   "/agent-spec/custom-look-and-feel/slots",
+   "/agent-spec/migrate/v2",
+   "/agent-spec/prebuilt-components/chat",
+   "/agent-spec/prebuilt-components/chat-controls",
+   "/agent-spec/prebuilt-components/copilot-threads-drawer",
+   "/agent-spec/prebuilt-components/popup"
+  ],
+  "/agent-spec/prebuilt-components/chat-controls": [
+   "/agent-spec/intelligence/capture-interactions"
+  ],
+  "/agent-spec/multimodal-attachments": [],
+  "/agent-spec/prebuilt-components/chat": [
+   "/agent-spec/custom-look-and-feel/css",
+   "/agent-spec/custom-look-and-feel/headless-ui",
+   "/agent-spec/custom-look-and-feel/slots",
+   "/agent-spec/headless-threads",
+   "/agent-spec/migrate/v2",
+   "/agent-spec/prebuilt-components/copilot-threads-drawer",
+   "/agent-spec/prebuilt-components/popup",
+   "/agent-spec/prebuilt-components/sidebar"
+  ],
+  "/agent-spec/voice": [
+   "/agent-spec/multimodal-attachments"
+  ],
+  "/agent-spec/custom-look-and-feel/css": [
+   "/agent-spec/custom-look-and-feel/headless-ui",
+   "/agent-spec/custom-look-and-feel/slots"
+  ],
+  "/agent-spec/generative-ui/reasoning": [
+   "/agent-spec/custom-look-and-feel/reasoning-messages"
+  ],
+  "/agent-spec/custom-look-and-feel/markdown": [
+   "/agent-spec/custom-look-and-feel/slots",
+   "/agent-spec/generative-ui/tool-rendering"
+  ],
+  "/agent-spec/custom-look-and-feel/headless-ui": [
+   "/agent-spec/custom-look-and-feel/slots",
+   "/agent-spec/programmatic-control"
+  ],
+  "/agent-spec/custom-look-and-feel/slots": [
+   "/agent-spec/custom-look-and-feel/markdown",
+   "/agent-spec/generative-ui/tool-rendering"
+  ],
+  "/agent-spec/custom-look-and-feel/reasoning-messages": [],
+  "/agent-spec/prebuilt-components/copilot-threads-drawer": [
+   "/agent-spec/AG-UI-Streams",
+   "/agent-spec/headless-threads",
+   "/agent-spec/prebuilt-components/chat",
+   "/agent-spec/threads-lifecycle"
+  ],
+  "/agent-spec/generative-ui/tool-based": [
+   "/agent-spec/custom-look-and-feel/headless-ui",
+   "/agent-spec/generative-ui/tool-rendering",
+   "/agent-spec/human-in-the-loop"
+  ],
+  "/agent-spec/headless-threads": [
+   "/agent-spec/intelligence/quickstart",
+   "/agent-spec/intelligence/self-hosting",
+   "/agent-spec/intelligence/threads-explained",
+   "/agent-spec/prebuilt-components/copilot-threads-drawer",
+   "/agent-spec/threads-import",
+   "/agent-spec/threads-lifecycle"
+  ],
+  "/agent-spec/generative-ui/tool-rendering": [],
+  "/agent-spec/generative-ui/state-rendering": [
+   "/agent-spec/shared-state",
+   "/agent-spec/shared-state/streaming"
+  ],
+  "/agent-spec/generative-ui/components/state-and-actions": [
+   "/agent-spec/generative-ui/components/catalogs"
+  ],
+  "/agent-spec/generative-ui/components/catalogs": [
+   "/agent-spec/generative-ui/components",
+   "/agent-spec/generative-ui/components/standard-catalog",
+   "/agent-spec/generative-ui/components/state-and-actions"
+  ],
+  "/agent-spec/generative-ui/components/standard-catalog": [
+   "/agent-spec/generative-ui/components/catalogs",
+   "/agent-spec/generative-ui/components/standard-catalog/audio-player",
+   "/agent-spec/generative-ui/components/standard-catalog/badge",
+   "/agent-spec/generative-ui/components/standard-catalog/blockquote",
+   "/agent-spec/generative-ui/components/standard-catalog/bold",
+   "/agent-spec/generative-ui/components/standard-catalog/box",
+   "/agent-spec/generative-ui/components/standard-catalog/button",
+   "/agent-spec/generative-ui/components/standard-catalog/caption",
+   "/agent-spec/generative-ui/components/standard-catalog/card",
+   "/agent-spec/generative-ui/components/standard-catalog/carousel",
+   "/agent-spec/generative-ui/components/standard-catalog/chart",
+   "/agent-spec/generative-ui/components/standard-catalog/check-box",
+   "/agent-spec/generative-ui/components/standard-catalog/choice-picker",
+   "/agent-spec/generative-ui/components/standard-catalog/citation",
+   "/agent-spec/generative-ui/components/standard-catalog/code",
+   "/agent-spec/generative-ui/components/standard-catalog/column",
+   "/agent-spec/generative-ui/components/standard-catalog/date-time-input",
+   "/agent-spec/generative-ui/components/standard-catalog/divider",
+   "/agent-spec/generative-ui/components/standard-catalog/entity-card",
+   "/agent-spec/generative-ui/components/standard-catalog/favicon",
+   "/agent-spec/generative-ui/components/standard-catalog/flashcard-flip",
+   "/agent-spec/generative-ui/components/standard-catalog/flow",
+   "/agent-spec/generative-ui/components/standard-catalog/follow-up",
+   "/agent-spec/generative-ui/components/standard-catalog/form",
+   "/agent-spec/generative-ui/components/standard-catalog/grid",
+   "/agent-spec/generative-ui/components/standard-catalog/html-view",
+   "/agent-spec/generative-ui/components/standard-catalog/icon",
+   "/agent-spec/generative-ui/components/standard-catalog/image",
+   "/agent-spec/generative-ui/components/standard-catalog/image-grid",
+   "/agent-spec/generative-ui/components/standard-catalog/italic",
+   "/agent-spec/generative-ui/components/standard-catalog/label",
+   "/agent-spec/generative-ui/components/standard-catalog/link",
+   "/agent-spec/generative-ui/components/standard-catalog/link-card",
+   "/agent-spec/generative-ui/components/standard-catalog/list",
+   "/agent-spec/generative-ui/components/standard-catalog/map",
+   "/agent-spec/generative-ui/components/standard-catalog/markdown",
+   "/agent-spec/generative-ui/components/standard-catalog/math",
+   "/agent-spec/generative-ui/components/standard-catalog/modal",
+   "/agent-spec/generative-ui/components/standard-catalog/popover",
+   "/agent-spec/generative-ui/components/standard-catalog/pressable",
+   "/agent-spec/generative-ui/components/standard-catalog/pulse-indicator",
+   "/agent-spec/generative-ui/components/standard-catalog/radio",
+   "/agent-spec/generative-ui/components/standard-catalog/radio-group",
+   "/agent-spec/generative-ui/components/standard-catalog/row",
+   "/agent-spec/generative-ui/components/standard-catalog/segmented-control",
+   "/agent-spec/generative-ui/components/standard-catalog/select",
+   "/agent-spec/generative-ui/components/standard-catalog/shimmer-text",
+   "/agent-spec/generative-ui/components/standard-catalog/slider",
+   "/agent-spec/generative-ui/components/standard-catalog/spacer",
+   "/agent-spec/generative-ui/components/standard-catalog/strikethrough",
+   "/agent-spec/generative-ui/components/standard-catalog/svg",
+   "/agent-spec/generative-ui/components/standard-catalog/table",
+   "/agent-spec/generative-ui/components/standard-catalog/tabs",
+   "/agent-spec/generative-ui/components/standard-catalog/text",
+   "/agent-spec/generative-ui/components/standard-catalog/text-area",
+   "/agent-spec/generative-ui/components/standard-catalog/text-field",
+   "/agent-spec/generative-ui/components/standard-catalog/title",
+   "/agent-spec/generative-ui/components/standard-catalog/tooltip",
+   "/agent-spec/generative-ui/components/standard-catalog/underline",
+   "/agent-spec/generative-ui/components/standard-catalog/video",
+   "/agent-spec/generative-ui/components/theming"
+  ],
+  "/agent-spec/generative-ui/components": [
+   "/agent-spec/generative-ui/components/catalogs",
+   "/agent-spec/generative-ui/components/from-a2ui",
+   "/agent-spec/generative-ui/components/markdown-mode",
+   "/agent-spec/generative-ui/components/standard-catalog",
+   "/agent-spec/generative-ui/components/state-and-actions",
+   "/agent-spec/generative-ui/components/surfaces",
+   "/agent-spec/generative-ui/components/theming",
+   "/agent-spec/generative-ui/components/transports",
+   "/agent-spec/inspector"
+  ],
+  "/agent-spec/generative-ui/components/surfaces": [
+   "/agent-spec/generative-ui/components",
+   "/agent-spec/generative-ui/components/catalogs"
+  ],
+  "/agent-spec/generative-ui/components/markdown-mode": [
+   "/agent-spec/generative-ui/components/state-and-actions",
+   "/agent-spec/generative-ui/components/surfaces",
+   "/agent-spec/generative-ui/components/transports"
+  ],
+  "/agent-spec/generative-ui/components/from-a2ui": [
+   "/agent-spec/generative-ui/components/catalogs",
+   "/agent-spec/generative-ui/components/markdown-mode",
+   "/agent-spec/generative-ui/components/standard-catalog",
+   "/agent-spec/generative-ui/components/state-and-actions",
+   "/agent-spec/generative-ui/components/surfaces"
+  ],
+  "/agent-spec/generative-ui/components/transports": [
+   "/agent-spec/generative-ui/components/markdown-mode",
+   "/agent-spec/generative-ui/components/standard-catalog"
+  ],
+  "/agent-spec/generative-ui/components/theming": [],
+  "/agent-spec/generative-ui/a2ui": [
+   "/agent-spec/generative-ui/a2ui/dynamic-schema",
+   "/agent-spec/generative-ui/a2ui/fixed-schema",
+   "/agent-spec/generative-ui/a2ui/styling",
+   "/agent-spec/generative-ui/components"
+  ],
+  "/agent-spec/generative-ui/json-render": [
+   "/agent-spec/generative-ui/hashbrown"
+  ],
+  "/agent-spec/generative-ui/hashbrown": [
+   "/agent-spec/generative-ui/json-render"
+  ],
+  "/agent-spec/shared-state": [
+   "/agent-spec/inspector",
+   "/agent-spec/programmatic-control",
+   "/agent-spec/shared-state/agent-readonly",
+   "/agent-spec/shared-state/rendering-in-app",
+   "/agent-spec/shared-state/streaming"
+  ],
+  "/agent-spec/generative-ui/mcp-apps": [
+   "/agent-spec/intelligence/quickstart"
+  ],
+  "/agent-spec/generative-ui/a2ui/dynamic-schema": [
+   "/agent-spec/generative-ui/a2ui/fixed-schema"
+  ],
+  "/agent-spec/generative-ui/open-generative-ui": [
+   "/agent-spec/frontend-tools"
+  ],
+  "/agent-spec/generative-ui/a2ui/fixed-schema": [
+   "/agent-spec/generative-ui/a2ui/advanced",
+   "/agent-spec/generative-ui/a2ui/dynamic-schema"
+  ],
+  "/agent-spec/shared-state/rendering-in-app": [
+   "/agent-spec/shared-state",
+   "/agent-spec/shared-state/agent-readonly",
+   "/agent-spec/shared-state/streaming"
+  ],
+  "/agent-spec/shared-state/streaming": [
+   "/agent-spec/shared-state"
+  ],
+  "/agent-spec/human-in-the-loop/headless": [
+   "/agent-spec/human-in-the-loop",
+   "/agent-spec/human-in-the-loop/useInterrupt"
+  ],
+  "/agent-spec/human-in-the-loop/useInterrupt": [
+   "/agent-spec/human-in-the-loop"
+  ],
+  "/agent-spec/shared-state/agent-readonly": [
+   "/agent-spec/inspector",
+   "/agent-spec/shared-state",
+   "/agent-spec/shared-state/streaming"
+  ],
+  "/agent-spec/human-in-the-loop": [
+   "/agent-spec/human-in-the-loop/headless",
+   "/agent-spec/human-in-the-loop/useInterrupt",
+   "/agent-spec/inspector"
+  ],
+  "/agent-spec/human-in-the-loop/governed-actions": [
+   "/agent-spec/frontend-tools",
+   "/agent-spec/human-in-the-loop",
+   "/agent-spec/human-in-the-loop/useInterrupt"
+  ],
+  "/agent-spec/vs-code-extension": [
+   "/agent-spec/troubleshooting/event-inspector",
+   "/agent-spec/troubleshooting/hook-explorer"
+  ],
+  "/agent-spec/inspector": [
+   "/agent-spec/AG-UI-Streams",
+   "/agent-spec/agent-config",
+   "/agent-spec/agentic-protocols/ag-ui",
+   "/agent-spec/backend/copilot-runtime",
+   "/agent-spec/backend/runtime-endpoints",
+   "/agent-spec/frontend-tools",
+   "/agent-spec/generative-ui/components",
+   "/agent-spec/headless-threads",
+   "/agent-spec/intelligence/overview",
+   "/agent-spec/intelligence/quickstart",
+   "/agent-spec/learning",
+   "/agent-spec/quickstart",
+   "/agent-spec/shared-state",
+   "/agent-spec/shared-state/agent-readonly",
+   "/agent-spec/troubleshooting/debug-mode",
+   "/agent-spec/troubleshooting/error-debugging",
+   "/agent-spec/vs-code-extension"
+  ],
+  "/agent-spec/runtime-server-adapter": [
+   "/agent-spec/backend/runtime-endpoints",
+   "/agent-spec/intelligence/quickstart"
+  ],
+  "/agent-spec/langgraph": [
+   "/agent-spec/frontend-tools",
+   "/agent-spec/quickstart",
+   "/agent-spec/wayflow"
+  ],
+  "/agent-spec/wayflow": [
+   "/agent-spec/frontend-tools",
+   "/agent-spec/langgraph",
+   "/agent-spec/quickstart"
+  ],
+  "/agent-spec/auth": [
+   "/agent-spec/backend/runtime-endpoints",
+   "/agent-spec/human-in-the-loop",
+   "/agent-spec/intelligence/quickstart",
+   "/agent-spec/threads-lifecycle"
+  ],
+  "/agent-spec/programmatic-control": [
+   "/agent-spec/headless"
+  ]
+ }
+}

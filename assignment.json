@@ -1,0 +1,947 @@
+{
+ "framework": "Agent Spec",
+ "ui": "react",
+ "repo": "copilotkit-agent-spec-react",
+ "docBase": "https://docs.copilotkit.ai/agent-spec/",
+ "versions": {
+  "@copilotkit/react-core": "1.91.0",
+  "@copilotkit/react-ui": "1.91.0",
+  "@copilotkit/runtime": "1.91.0",
+  "@ag-ui/client": "1.0.2",
+  "next": "16.4.6",
+  "react": "19.3.0",
+  "ag-ui-agent-spec": "0.2.0",
+  "pyagentspec": "26.3.1",
+  "langgraph": "1.2.24",
+  "wayflowcore": "26.1.2"
+ },
+ "testedContext": {
+  "os": "Microsoft Windows 11 Pro",
+  "packageManager": "npm 11 (Node 26.7.0)"
+ },
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "Use an existing agent",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "quickstart",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    2,
+    25
+   ],
+   "notes": [
+    "Note: Python 3.10 to 3.13 here, 3.10 to 3.14 on the LangGraph / WayFlow pages; the doc installs @ag-ui/client@1.0.2, older than the current 1.0.5."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "quickstart-starter",
+   "label": "CLI/Start From Scratch",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "quickstart?path=start-from-scratch",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: the with-agent-spec starter pins very old preview packages (@copilotkit/* 0.0.0-mme-ag-ui-0-0-46, @ag-ui/* 0.0.46); bumping them to today's versions breaks the build."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "prebuilt-chat",
+   "label": "CopilotChat",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": true,
+   "docPath": "prebuilt-components/chat",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    20
+   ],
+   "notes": [
+    "Note: now in the sidebar; the code example sits behind \"Not available for agent-spec yet\" (on the Built-in Agent page it links to); works with the Agent Spec agent."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "prebuilt-sidebar",
+   "label": "CopilotSidebar",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": true,
+   "docPath": "prebuilt-components/sidebar",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    20
+   ],
+   "notes": [
+    "Note: now in the sidebar; the code example sits behind \"Not available for agent-spec yet\" (on the Built-in Agent page it links to); works with the Agent Spec agent."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "prebuilt-popup",
+   "label": "CopilotPopup",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": true,
+   "docPath": "prebuilt-components/popup",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    20
+   ],
+   "notes": [
+    "Note: now in the sidebar; the code example sits behind \"Not available for agent-spec yet\" (on the Built-in Agent page it links to); works with the Agent Spec agent."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "chat-controls",
+   "label": "Open, Close and Feedback",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": true,
+   "docPath": "prebuilt-components/chat-controls",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    21
+   ],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "programmatic-control",
+   "label": "Programmatic Control",
+   "kind": "guide",
+   "group": "Prebuilt Components",
+   "child": true,
+   "docPath": "programmatic-control",
+   "reachable": "in-content",
+   "status": "✅",
+   "findings": [
+    20
+   ],
+   "notes": [
+    "Note: in-content page (linked from Headless UI and Shared State); the page never shows where AgentTrigger mounts."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "css",
+   "label": "CSS Customization",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/css",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    20
+   ],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "slots",
+   "label": "Slots (Subcomponents)",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/slots",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "markdown",
+   "label": "Markdown Rendering",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/markdown",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "headless-ui",
+   "label": "Fully headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    17
+   ],
+   "notes": [
+    "Note: no code on the page (\"Not available for agent-spec yet\" on both samples); the Built-in Agent page's headless chat it links to works on the Agent Spec agent."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "reasoning-messages",
+   "label": "Reasoning Messages",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/reasoning-messages",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    6
+   ],
+   "notes": [
+    "Issue: no reasoning card ever shows; the Agent Spec adapter emits no reasoning events."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "reasoning",
+   "label": "Reasoning",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "generative-ui/reasoning",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    6
+   ],
+   "notes": [
+    "Issue: no reasoning card shows; the page says \"Not available for agent-spec yet\" and the adapter emits no reasoning events."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "multimodal",
+   "label": "Multimodal Attachments",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "multimodal-attachments",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    7
+   ],
+   "notes": [
+    "Issue: the attached image never reaches the Agent Spec agent; it answers as if there were no image."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "voice",
+   "label": "Voice",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "voice",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    20,
+    24
+   ],
+   "notes": [
+    "Note: the page prints no code (\"Not available for agent-spec yet\"); the Built-in Agent page's code works with the Agent Spec agent once its agent is swapped."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "prebuilt-components-copilot-threads-drawer",
+   "label": "Threads-Drawer",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "prebuilt-components/copilot-threads-drawer",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "headless-threads",
+   "label": "Headless Threads",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "headless-threads",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    19
+   ],
+   "notes": [
+    "Note: Next.js reports the unstable require('node:crypto').randomUUID() in a Client Component; agent and verifyAppSession are never defined."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Add Agent Powers",
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: the background never changes; the page gives no Agent Spec ClientTool, and the adapter does not forward browser tools."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: incomplete code (the useComponent snippet is empty); no chart renders, the tool never reaches the agent."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    3,
+    11
+   ],
+   "notes": [
+    "Issue: every run fails with OpenAI 400 (function tools with reasoning_effort not supported for gpt-6-luna); get_weather returns a plain string the card parses as JSON."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "state-rendering",
+   "label": "State Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/state-rendering",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    8
+   ],
+   "notes": [
+    "Issue: incomplete code (subscribe step empty, no backend); the panel stays empty, Agent Spec has no shared state."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "components",
+   "label": "Components and surfaces",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": false,
+   "docPath": "generative-ui/components",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    16,
+    4
+   ],
+   "notes": [
+    "Issue: route.ts is BuiltInAgent code; on the Agent Spec agent no surface renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "components-surfaces",
+   "label": "Surfaces",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "generative-ui/components/surfaces",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: not working; the render tool never reaches the Agent Spec agent, so no surface renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "components-catalogs",
+   "label": "Catalogs",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "generative-ui/components/catalogs",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: not working; the render tool never reaches the Agent Spec agent, so no surface renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "components-standard-catalog",
+   "label": "Standard catalog",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "generative-ui/components/standard-catalog",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: not working; the render tool never reaches the Agent Spec agent, so no surface renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "components-state-actions",
+   "label": "State and actions",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "generative-ui/components/state-and-actions",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: not working; the render tool never reaches the Agent Spec agent, so no surface renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "components-theming",
+   "label": "Theming",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "generative-ui/components/theming",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: not working; the render tool never reaches the Agent Spec agent, so no surface renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "components-transports",
+   "label": "Transport",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "generative-ui/components/transports",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: not working; the render tool never reaches the Agent Spec agent, so no surface renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "components-markdown-mode",
+   "label": "Markdown mode",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "generative-ui/components/markdown-mode",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: not working; the render tool never reaches the Agent Spec agent, so no surface renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "components-from-a2ui",
+   "label": "Adopt from A2ui",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "generative-ui/components/from-a2ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: not working; the render tool never reaches the Agent Spec agent, so no surface renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "a2ui",
+   "label": "A2UI",
+   "kind": "guide",
+   "group": "A2UI",
+   "child": true,
+   "docPath": "generative-ui/a2ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: no surface renders; the injected A2UI tool never reaches the Agent Spec agent (the adapter drops the run's tools)."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "a2ui-dynamic",
+   "label": "Dynamic Schema A2UI",
+   "kind": "guide",
+   "group": "A2UI",
+   "child": true,
+   "docPath": "generative-ui/a2ui/dynamic-schema",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: missing code (definitions, renderers, catalog and provider steps are empty); no surface renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "a2ui-fixed",
+   "label": "Fixed Schema A2UI",
+   "kind": "guide",
+   "group": "A2UI",
+   "child": true,
+   "docPath": "generative-ui/a2ui/fixed-schema",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    22
+   ],
+   "notes": [
+    "Issue: missing code (renderers and catalog empty, no Agent Spec agent owning display_flight); no flight card."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "json-render",
+   "label": "JSON Render",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "generative-ui/json-render",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    13
+   ],
+   "notes": [
+    "Issue: missing code (catalog.ts / registry.tsx never printed, no agent emits the spec); no dashboard renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "hashbrown",
+   "label": "Hashbrown",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "generative-ui/hashbrown",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    12,
+    13
+   ],
+   "notes": [
+    "Issue: missing code; HashBrownRenderMessage is never defined or imported (ReferenceError)."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "mcp-apps",
+   "label": "MCP Apps",
+   "kind": "guide",
+   "group": "Open-Ended",
+   "child": true,
+   "docPath": "generative-ui/mcp-apps",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: not working; the runtime snippet is empty and the MCP tools never reach the Agent Spec agent, so no app renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "open-generative-ui",
+   "label": "Open Generative UI",
+   "kind": "guide",
+   "group": "Open-Ended",
+   "child": true,
+   "docPath": "generative-ui/open-generative-ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: missing code (runtime and page samples empty); no generated UI renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": false,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    8
+   ],
+   "notes": [
+    "Issue: missing code (only a fragment); no notes appear, Agent Spec has no shared state."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "rendering-in-app",
+   "label": "Render agent state in your app",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/rendering-in-app",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    23
+   ],
+   "notes": [
+    "Note: the page's provider names no agent; add agent=\"my_agent\"."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "state-streaming",
+   "label": "State Streaming",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/streaming",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    8
+   ],
+   "notes": [
+    "Issue: missing code (no code for Agent Spec); the document never streams."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "agent-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    9
+   ],
+   "notes": [
+    "Issue: missing code; the context never reaches the Agent Spec agent, it knows nothing about the user."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "human-in-the-loop",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": false,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    3
+   ],
+   "notes": [
+    "Issue: every run fails with OpenAI 400 (function tools with reasoning_effort are not supported for gpt-6-luna), so the option buttons never show."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    10
+   ],
+   "notes": [
+    "Issue: missing code; Agent Spec has no interrupts, the approval card never shows."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "headless-interrupts",
+   "label": "Headless interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: the page has no code for Agent Spec (\"Not available for agent-spec yet\"), and Agent Spec has no interrupts."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "governed-actions",
+   "label": "Governed Action Approval UI",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/governed-actions",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    14
+   ],
+   "notes": [
+    "Issue: the backend code is a LangGraph Python agent; no Agent Spec agent, no approval card."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "webmcp",
+   "label": "WebMCP",
+   "kind": "guide",
+   "group": "Add Agent Powers",
+   "child": false,
+   "docPath": "webmcp",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    15
+   ],
+   "notes": [
+    "Issue: searchOrders is never defined; the agent never calls the tool."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "langgraph",
+   "label": "Agent Spec LangGraph Integration with AG-UI",
+   "kind": "guide",
+   "group": "Agent Spec",
+   "child": true,
+   "docPath": "langgraph",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    18
+   ],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "wayflow",
+   "label": "Agent Spec WayFlow Integration with AG-UI",
+   "kind": "guide",
+   "group": "Agent Spec",
+   "child": true,
+   "docPath": "wayflow",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    18
+   ],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "subagents",
+   "label": "Sub-Agents",
+   "kind": "guide",
+   "group": "Add Agent Powers",
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: the page has no code for Agent Spec (\"Not available for agent-spec yet\")."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "inspector",
+   "label": "Inspector",
+   "kind": "guide",
+   "group": "Backend",
+   "child": false,
+   "docPath": "inspector",
+   "reachable": "sidebar",
+   "excluded": "Backend section of the docs sidebar (QA-RULES §9)",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "vs-code-extension",
+   "label": "VS Code Extension",
+   "kind": "guide",
+   "group": "Backend",
+   "child": false,
+   "docPath": "vs-code-extension",
+   "reachable": "sidebar",
+   "excluded": "Backend section of the docs sidebar (QA-RULES §9)",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "auth",
+   "label": "Authentication",
+   "kind": "guide",
+   "group": "Backend",
+   "child": false,
+   "docPath": "auth",
+   "reachable": "sidebar",
+   "excluded": "Backend section of the docs sidebar (QA-RULES §9)",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "runtime-server-adapter",
+   "label": "Deploy to any runtime",
+   "kind": "guide",
+   "group": "Backend",
+   "child": false,
+   "docPath": "runtime-server-adapter",
+   "reachable": "sidebar",
+   "excluded": "Backend section of the docs sidebar (QA-RULES §9)",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "probed": false
+  }
+ ]
+}

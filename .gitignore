@@ -1,0 +1,32 @@
+# secrets
+.env
+.env.*
+!.env.example
+# deps / builds
+node_modules/
+.next/
+.langgraph_api/
+dist/
+# recordings and scratch (clips live in CI artifacts and 3-output/<date>/deliver/, not git)
+*.webm
+*.mp4
+autorecorder/videos/
+clips-staging/
+staging/
+logs/
+*.log
+frontend-create-next-app.git.bak/
+ci-artifacts/
+# recorder / pipeline run output
+runs/
+# never commit keys (QA-RULES §10)
+*.env
+*.env.txt
+
+# generated after install by autorecorder/scripts/write-versions.mjs
+frontend/VERSIONS.md
+.venv/
+logs/
+__pycache__/
+*.pyc
+out/

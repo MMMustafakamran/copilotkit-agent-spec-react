@@ -1,0 +1,41 @@
+// ADDED: not on the Agent Spec page (its route.ts snippet is missing, "Not available for agent-spec yet"); verbatim from the
+// Built-in Agent page the banner links to. It runs CopilotKit's Built-in Agent (createBuiltInAgent), wrong-framework code for
+// the Agent Spec section, so it is kept here for reading only; the running route is route.ts next to it.
+import type { NextRequest } from "next/server";
+import {
+  CopilotRuntime,
+  createCopilotRuntimeHandler,
+  InMemoryAgentRunner,
+} from "@copilotkit/runtime/v2";
+import { createBuiltInAgent } from "@/lib/factory/tanstack-factory";
+import { createTranscriptionService } from "@/lib/transcription-service";
+// Wrap handlers so inbound x-* headers (e.g. x-aimock-context) are bound
+// into ALS for the factory's `forwardingFetch` to re-attach on outbound
+// LLM calls. See @/lib/header-forwarding for the full rationale.
+import { withForwardedHeaders } from "@/lib/header-forwarding";
+
+let cachedHandler: ((req: Request) => Promise<Response>) | null = null;
+function getHandler(): (req: Request) => Promise<Response> {
+  if (cachedHandler) return cachedHandler;
+
+  const runtime = new CopilotRuntime({
+    agents: { "voice-demo": createBuiltInAgent() },
+    runner: new InMemoryAgentRunner(),
+    transcriptionService: createTranscriptionService(),
+  });
+
+  cachedHandler = createCopilotRuntimeHandler({
+    runtime,
+    basePath: "/api/copilotkit-voice",
+  });
+  return cachedHandler;
+}
+
+export const POST = (req: NextRequest) =>
+  withForwardedHeaders(req, () => getHandler()(req));
+export const GET = (req: NextRequest) =>
+  withForwardedHeaders(req, () => getHandler()(req));
+export const PUT = (req: NextRequest) =>
+  withForwardedHeaders(req, () => getHandler()(req));
+export const DELETE = (req: NextRequest) =>
+  withForwardedHeaders(req, () => getHandler()(req));
